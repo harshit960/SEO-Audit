@@ -205,8 +205,33 @@
   display: none;
   cursor: pointer;
 }
-  
+  .nav-bar a {
+	padding: 12px 0;
+}
+.logbtn {
+  padding: 8px 22px !important;
+}
+.round1 {
+  border-radius: .25rem 0 0 .25rem;
+}
+.round2 {
+  border-radius: 0 .25rem .25rem 0;
+}
+.rrw {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+.rrwitem {
+	width: calc(25% - 16px);
+}
 @media (max-width: 768px) {
+  .rrwitem {
+	width: 100%;
+}
+  .width1 {
+    width: 88%;
+  }
   .navbor-box {
     display: flex;
     width: 100%;

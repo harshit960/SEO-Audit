@@ -24,10 +24,10 @@ const [showNav, setShowNav] = useState(false);
         <Link href="/blogs">Blogs</Link>
         <Link href="/tools" className="">Tools</Link>
         {/* <div className="">PRICING</div> */}
-        <div className=" bg-[#E5F4F2] rounded-full flex items-center mr-10">
+        <div className="rounded-full flex items-center mr-10">
 
           {/* <div className="px-4 ">LOGIN</div> */}
-          <Link href="/run" className=" bg-[#009379] rounded-full p-2 text-white w-full text-center">GET STARTED</Link>
+          <Link href="/run" className="logbtn bg-[#009379] rounded-full p-2 text-white w-full text-center">GET STARTED</Link>
 
         </div>
       </div>
