@@ -119,8 +119,8 @@ async function page() {
 
 
       </div >
-      <div className="h-[80vh] hidden bg-white  justify-evenly items-center">
-        <div className="flex-col w-96 ">
+      <div className="h-[80vh] hidden bg-white  justify-evenly items-center  w-96 ">
+        <div className="flex-col">
           <div className="text-4xl font-semibold">Blogs</div>
           <div className="text-sm my-10">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam, sequi vero hic modi qui quo culpa quibusdam saepe a nulla eum dolores alias voluptatum natus. Libero dolores blanditiis enim incidunt!</div>
           <div className="flex">
@@ -134,20 +134,20 @@ async function page() {
 
         <div className="flex-col">
           <div className="text-3xl font-bold">Recent Blogs</div>
-          <div className="flex-wrap flex mt-10 w-full justify-evenly">
+          <div className="rrw">
 
             {posts && posts.map(async (post:Post) => (
-              <Link href={`/blogs/${post.fields.id}`} key={post.fields.id}>
+              <Link href={`/blogs/${post.fields.id}`} key={post.fields.id}  className="rrwitem">
               <div className="flex mt-5 max-h-[500px] h-[500px]">
-                <div className="border w-96 bg-white rounded">
-                  <img className="w-96 bg-gray-400 h-60 " src={await getImg(post)}></img>
+                <div className="border bg-white rounded">
+                  <img className="bg-gray-400 h-60 w-full rounded" src={await getImg(post)}></img>
                   <div className="flex-col flex p-6 py-8">
                     <div className="flex mt-2 justify-between">
                       <div className="text-sm">{post.fields.date && dayjs(post.fields.date.toString()).format("D MMMM YYYY")}</div>
                       <div className="text-sm">3 min read</div>
                       
                     </div>
-                    <div className="text-2xl font-semibold line-clamp-2	mt-2">{post.fields.title}</div>
+                    <div className="text-lg sm:text-xl md:text-2xl font-semibold line-clamp-2 mt-2">{post.fields.title}</div>
                     <div className="text-sm mt-2 line-clamp-3">
                      {post.fields.body && post.fields.body.content.map((content: { content: any[]; }, index: React.Key | null | undefined) => (
                         <div key={index}>
